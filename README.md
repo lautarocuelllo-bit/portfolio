@@ -2,6 +2,8 @@
 
 Mi portfolio personal como desarrollador frontend: productos propios, proyectos para clientes, stack y contacto.
 
+**Sitio:** [lautarocuello.genesiscodestudio.com](https://lautarocuello.genesiscodestudio.com/)
+
 ## Stack
 
 - **React 19** + **TypeScript**
@@ -33,7 +35,7 @@ Otros scripts:
 
 ## Deploy
 
-Pensado para Vercel o Netlify sin configuración extra: build `npm run build`, carpeta `dist`.
+Publicado en Vercel en [lautarocuello.genesiscodestudio.com](https://lautarocuello.genesiscodestudio.com/). No necesita configuración extra: build `npm run build`, carpeta `dist`.
 
 ## Sobre el contenido
 
