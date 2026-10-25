@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lautaro Cuello | Frontend Developer</title>
+    <meta
+      name="description"
+      content="Desarrollador frontend en Mendoza, Argentina. Interfaces web y mobile con React, TypeScript y Tailwind. Fundador de Genesis Code Studio."
+    />
+    <meta property="og:title" content="Lautaro Cuello | Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Interfaces web y mobile con React, TypeScript y Tailwind."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0f0f10" />
+    <link rel="preload" as="image" href="/proyectos/stock-720.webp" />
+    <script>
+      // Aplica el tema antes de pintar para evitar el parpadeo.
+      try {
+        const saved = localStorage.getItem('theme')
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.classList.toggle('dark', dark)
+      } catch {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
